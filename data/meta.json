@@ -1015,7 +1015,7 @@
               "role": "mainboard"
             }
           ],
-          "meta_share": 0.0708,
+          "meta_share": 0.0732,
           "name": "Hei Bai, Forest Guardian",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-Brawl/Deck/hei-bai-forest-guardian-1434551",
           "sample_count": 3666
@@ -1336,7 +1336,7 @@
               "role": "mainboard"
             }
           ],
-          "meta_share": 0.028300000000000002,
+          "meta_share": 0.029300000000000003,
           "name": "Rofellos, Llanowar Emissary",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-Brawl/Deck/rofellos-llanowar-emissary-1433063",
           "sample_count": 4340
@@ -1840,391 +1840,10 @@
               "role": "mainboard"
             }
           ],
-          "meta_share": 0.0236,
+          "meta_share": 0.024399999999999998,
           "name": "Tam, the Possibility",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-Brawl/Deck/tam-the-possibility-1444302",
           "sample_count": 776
-        },
-        {
-          "colors": [
-            "R"
-          ],
-          "decklist": [
-            {
-              "name": "Krenko, Mob Boss",
-              "quantity": 1,
-              "role": "commander"
-            },
-            {
-              "name": "Cacophony Scamp",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Exuberant Fuseling",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Fanatical Firebrand",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Fireblade Charger",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Goblin Banneret",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Torch Courier",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Foundry Street Denizen",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Flame-Blessed Bolt",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Lightning Bolt",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Play with Fire",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Shock",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Strangle",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Goblin Bushwhacker",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Mass Hysteria",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Skirk Prospector",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Goblin Grenade",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Battle Cry Goblin",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Conspicuous Snoop",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Dragon Fodder",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Goblin Bombardment",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Goblin Instigator",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Goro-Goro, Disciple of Ryusei",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Moria Marauder",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Krenko's Command",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Rundvelt Hordemaster",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Shatterskull Smashing",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Draconautics Engineer",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Bitter Reunion",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Impact Tremors",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Lightning Strike",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Searslicer Goblin",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Hexing Squelcher",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Metallic Mimic",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Fable of the Mirror-Breaker",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Goblin Chainwhirler",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Goblin Warchief",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Goblin Chieftain",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Hobgoblin Bandit Lord",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Hulking Bugbear",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Krenko, Tin Street Kingpin",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Relic Robber",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Legion Warboss",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Pashalik Mons",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Squee, Dubious Monarch",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "You See a Pair of Goblins",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Howlsquad Heavy",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Shared Animosity",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Skewer the Critics",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Dropkick Bomber",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "General Kreat, the Boltbringer",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Gempalm Incinerator",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Goblin Rabblemaster",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Herald's Horn",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Hazoret's Monument",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Urza's Incubator",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Goblin Gang Leader",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Beetleback Chief",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Goblin Trashmaster",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Goblin Ringleader",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Roaming Throne",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Siege-Gang Commander",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Muxus, Goblin Grandee",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Castle Embereth",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Cavern of Souls",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Crawling Barrens",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Den of the Bugbear",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Hidden Volcano",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Mountain",
-              "quantity": 27,
-              "role": "mainboard"
-            },
-            {
-              "name": "Mutavault",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Nykthos, Shrine to Nyx",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Ramunap Ruins",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Sokenzan, Crucible of Defiance",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Three Tree City",
-              "quantity": 1,
-              "role": "mainboard"
-            }
-          ],
-          "meta_share": 0.0236,
-          "name": "Krenko, Mob Boss",
-          "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-Brawl/Deck/krenko-mob-boss-1130936",
-          "sample_count": 617
         },
         {
           "colors": [
@@ -2612,10 +2231,391 @@
               "role": "mainboard"
             }
           ],
-          "meta_share": 0.0236,
+          "meta_share": 0.024399999999999998,
           "name": "Mythweaver Poq",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-Brawl/Deck/mythweaver-poq-1443111",
           "sample_count": 1867
+        },
+        {
+          "colors": [
+            "R"
+          ],
+          "decklist": [
+            {
+              "name": "Krenko, Mob Boss",
+              "quantity": 1,
+              "role": "commander"
+            },
+            {
+              "name": "Cacophony Scamp",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Exuberant Fuseling",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Fanatical Firebrand",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Fireblade Charger",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Goblin Banneret",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Torch Courier",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Foundry Street Denizen",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Flame-Blessed Bolt",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Lightning Bolt",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Play with Fire",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Shock",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Strangle",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Goblin Bushwhacker",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Mass Hysteria",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Skirk Prospector",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Goblin Grenade",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Battle Cry Goblin",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Conspicuous Snoop",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Dragon Fodder",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Goblin Bombardment",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Goblin Instigator",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Goro-Goro, Disciple of Ryusei",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Moria Marauder",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Krenko's Command",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Rundvelt Hordemaster",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Shatterskull Smashing",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Draconautics Engineer",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Bitter Reunion",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Impact Tremors",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Lightning Strike",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Searslicer Goblin",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Hexing Squelcher",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Metallic Mimic",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Fable of the Mirror-Breaker",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Goblin Chainwhirler",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Goblin Warchief",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Goblin Chieftain",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Hobgoblin Bandit Lord",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Hulking Bugbear",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Krenko, Tin Street Kingpin",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Relic Robber",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Legion Warboss",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Pashalik Mons",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Squee, Dubious Monarch",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "You See a Pair of Goblins",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Howlsquad Heavy",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Shared Animosity",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Skewer the Critics",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Dropkick Bomber",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "General Kreat, the Boltbringer",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Gempalm Incinerator",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Goblin Rabblemaster",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Herald's Horn",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Hazoret's Monument",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Urza's Incubator",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Goblin Gang Leader",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Beetleback Chief",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Goblin Trashmaster",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Goblin Ringleader",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Roaming Throne",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Siege-Gang Commander",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Muxus, Goblin Grandee",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Castle Embereth",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Cavern of Souls",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Crawling Barrens",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Den of the Bugbear",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Hidden Volcano",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Mountain",
+              "quantity": 27,
+              "role": "mainboard"
+            },
+            {
+              "name": "Mutavault",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Nykthos, Shrine to Nyx",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Ramunap Ruins",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Sokenzan, Crucible of Defiance",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Three Tree City",
+              "quantity": 1,
+              "role": "mainboard"
+            }
+          ],
+          "meta_share": 0.0195,
+          "name": "Krenko, Mob Boss",
+          "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-Brawl/Deck/krenko-mob-boss-1130936",
+          "sample_count": 583
         },
         {
           "colors": [
@@ -2968,7 +2968,7 @@
               "role": "mainboard"
             }
           ],
-          "meta_share": 0.0189,
+          "meta_share": 0.0195,
           "name": "Bristly Bill, Spine Sower",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-Brawl/Deck/bristly-bill-spine-sower-1405795",
           "sample_count": 353
@@ -3391,7 +3391,7 @@
               "role": "mainboard"
             }
           ],
-          "meta_share": 0.0189,
+          "meta_share": 0.0195,
           "name": "Kotis, the Fangkeeper",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-Brawl/Deck/kotis-the-fangkeeper-1440559",
           "sample_count": 1333
@@ -3816,7 +3816,7 @@
               "role": "mainboard"
             }
           ],
-          "meta_share": 0.014199999999999999,
+          "meta_share": 0.0146,
           "name": "Go-Shintai of Life's Origin",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-Brawl/Deck/go-shintai-of-lifes-origin-1443740",
           "sample_count": 241
@@ -3917,7 +3917,7 @@
               "role": "mainboard"
             }
           ],
-          "meta_share": 0.014199999999999999,
+          "meta_share": 0.0146,
           "name": "Elspeth, Storm Slayer",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-Brawl/Deck/elspeth-storm-slayer-1443391",
           "sample_count": 527
@@ -4330,7 +4330,7 @@
               "role": "mainboard"
             }
           ],
-          "meta_share": 0.014199999999999999,
+          "meta_share": 0.0146,
           "name": "Miirym, Sentinel Wyrm",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-Brawl/Deck/miirym-sentinel-wyrm-1064527",
           "sample_count": 511
@@ -4340,7 +4340,7 @@
             "W"
           ],
           "decklist": [],
-          "meta_share": 0.014199999999999999,
+          "meta_share": 0.0146,
           "name": "Leonardo, Cutting Edge",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-Brawl/Deck/leonardo-cutting-edge-1430225",
           "sample_count": 341
@@ -4351,7 +4351,7 @@
             "G"
           ],
           "decklist": [],
-          "meta_share": 0.014199999999999999,
+          "meta_share": 0.0146,
           "name": "Roxanne, Starfall Savant",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-Brawl/Deck/roxanne-starfall-savant-1438955",
           "sample_count": 3230
@@ -4361,7 +4361,7 @@
             "U"
           ],
           "decklist": [],
-          "meta_share": 0.014199999999999999,
+          "meta_share": 0.0146,
           "name": "Jace, Reality Sculptor",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-Brawl/Deck/jace-reality-sculptor-1438468",
           "sample_count": 93
@@ -4373,7 +4373,7 @@
             "G"
           ],
           "decklist": [],
-          "meta_share": 0.014199999999999999,
+          "meta_share": 0.0146,
           "name": "Slimefoot and Squee",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-Brawl/Deck/slimefoot-and-squee-1152369",
           "sample_count": 1064
@@ -4383,7 +4383,7 @@
             "G"
           ],
           "decklist": [],
-          "meta_share": 0.014199999999999999,
+          "meta_share": 0.0146,
           "name": "The Notary Hobbits",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-Brawl/Deck/the-notary-hobbits-1431610",
           "sample_count": 124
@@ -4394,7 +4394,7 @@
             "G"
           ],
           "decklist": [],
-          "meta_share": 0.009399999999999999,
+          "meta_share": 0.0098,
           "name": "Aerid Konstrari",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-Brawl/Deck/aerid-konstrari-1439790",
           "sample_count": 155
@@ -4405,7 +4405,7 @@
             "R"
           ],
           "decklist": [],
-          "meta_share": 0.009399999999999999,
+          "meta_share": 0.0098,
           "name": "Laughing Jasper Flint",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-Brawl/Deck/laughing-jasper-flint-1444293",
           "sample_count": 1147
@@ -4416,7 +4416,7 @@
             "G"
           ],
           "decklist": [],
-          "meta_share": 0.009399999999999999,
+          "meta_share": 0.0098,
           "name": "Yuna, Hope of Spira",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-Brawl/Deck/yuna-hope-of-spira-1381003",
           "sample_count": 4154
@@ -4426,7 +4426,7 @@
             "G"
           ],
           "decklist": [],
-          "meta_share": 0.009399999999999999,
+          "meta_share": 0.0098,
           "name": "Captain Kathryn Janeway",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-Brawl/Deck/captain-kathryn-janeway-1438339",
           "sample_count": 93
@@ -4438,7 +4438,7 @@
             "R"
           ],
           "decklist": [],
-          "meta_share": 0.009399999999999999,
+          "meta_share": 0.0098,
           "name": "Doctor Doom, King of Latveria",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-Brawl/Deck/doctor-doom-king-of-latveria-1443775",
           "sample_count": 310
@@ -4449,7 +4449,7 @@
             "U"
           ],
           "decklist": [],
-          "meta_share": 0.009399999999999999,
+          "meta_share": 0.0098,
           "name": "Yorion, Sky Nomad",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-Brawl/Deck/yorion-sky-nomad-891410",
           "sample_count": 20138
@@ -4459,7 +4459,7 @@
             "B"
           ],
           "decklist": [],
-          "meta_share": 0.009399999999999999,
+          "meta_share": 0.0098,
           "name": "Sephiroth, Fabled SOLDIER",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-Brawl/Deck/sephiroth-fabled-soldier-1430623",
           "sample_count": 186
@@ -4470,7 +4470,7 @@
             "B"
           ],
           "decklist": [],
-          "meta_share": 0.009399999999999999,
+          "meta_share": 0.0098,
           "name": "Amalia Benavides Aguirre",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-Brawl/Deck/obzedat-ghost-council-1160729",
           "sample_count": 410
@@ -4480,7 +4480,7 @@
             "W"
           ],
           "decklist": [],
-          "meta_share": 0.009399999999999999,
+          "meta_share": 0.0098,
           "name": "Heliod, Sun-Crowned",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-Brawl/Deck/heliod-sun-crowned-1439010",
           "sample_count": 692
@@ -4492,7 +4492,7 @@
             "G"
           ],
           "decklist": [],
-          "meta_share": 0.009399999999999999,
+          "meta_share": 0.0098,
           "name": "Pantlaza, Sun-Favored",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-Brawl/Deck/pantlaza-sun-favored-1441109",
           "sample_count": 111
@@ -4504,22 +4504,10 @@
             "G"
           ],
           "decklist": [],
-          "meta_share": 0.009399999999999999,
+          "meta_share": 0.0098,
           "name": "Korvold, Fae-Cursed King",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-Brawl/Deck/korvold-fae-cursed-king-1434116",
           "sample_count": 232
-        },
-        {
-          "colors": [
-            "U",
-            "B",
-            "R"
-          ],
-          "decklist": [],
-          "meta_share": 0.009399999999999999,
-          "name": "Nicol Bolas, God-Pharaoh",
-          "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-Brawl/Deck/nicol-bolas-god-pharaoh-1126665",
-          "sample_count": 1333
         },
         {
           "colors": [
@@ -4527,7 +4515,7 @@
             "B"
           ],
           "decklist": [],
-          "meta_share": 0.009399999999999999,
+          "meta_share": 0.0098,
           "name": "Zoraline, Cosmos Caller",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-Brawl/Deck/zoraline-cosmos-caller-1384289",
           "sample_count": 156
@@ -4538,28 +4526,17 @@
             "G"
           ],
           "decklist": [],
-          "meta_share": 0.009399999999999999,
+          "meta_share": 0.0098,
           "name": "Imoti, Celebrant of Bounty",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-Brawl/Deck/imoti-celebrant-of-bounty-1434818",
           "sample_count": 255
         },
         {
           "colors": [
-            "U",
-            "G"
-          ],
-          "decklist": [],
-          "meta_share": 0.009399999999999999,
-          "name": "Kinnan, Bonder Prodigy",
-          "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-Brawl/Deck/kinnan-bonder-prodigy-1435699",
-          "sample_count": 310
-        },
-        {
-          "colors": [
             "W"
           ],
           "decklist": [],
-          "meta_share": 0.009399999999999999,
+          "meta_share": 0.0098,
           "name": "Liliana the Faultless",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-Brawl/Deck/liliana-the-faultless-1436243",
           "sample_count": 62
@@ -4570,7 +4547,7 @@
             "G"
           ],
           "decklist": [],
-          "meta_share": 0.009399999999999999,
+          "meta_share": 0.0098,
           "name": "Sythis, Harvest's Hand",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-Brawl/Deck/sythis-harvests-hand-1436846",
           "sample_count": 341
@@ -4584,7 +4561,7 @@
             "G"
           ],
           "decklist": [],
-          "meta_share": 0.009399999999999999,
+          "meta_share": 0.0098,
           "name": "Esika, God of the Tree",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-Brawl/Deck/esika-god-of-the-tree-1368228",
           "sample_count": 5505
@@ -4595,22 +4572,10 @@
             "U"
           ],
           "decklist": [],
-          "meta_share": 0.009399999999999999,
+          "meta_share": 0.0098,
           "name": "Kastral, the Windcrested",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-Brawl/Deck/kastral-the-windcrested-1166749",
           "sample_count": 2427
-        },
-        {
-          "colors": [
-            "W",
-            "B",
-            "G"
-          ],
-          "decklist": [],
-          "meta_share": 0.009399999999999999,
-          "name": "Atraxa, Grand Unifier",
-          "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-Brawl/Deck/atraxa-grand-unifier-1430266",
-          "sample_count": 708
         }
       ],
       "sample_size": null,
@@ -4626,7 +4591,7 @@
           ],
           "decklist": [
             {
-              "name": "Burst Lightning",
+              "name": "Kumano Faces Kakkazan",
               "quantity": 4,
               "role": "mainboard"
             },
@@ -4636,48 +4601,23 @@
               "role": "mainboard"
             },
             {
-              "name": "Soul-Scar Mage",
+              "name": "Pompous Battlemage",
               "quantity": 2,
+              "role": "mainboard"
+            },
+            {
+              "name": "Soul-Scar Mage",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Burst Lightning",
+              "quantity": 3,
               "role": "mainboard"
             },
             {
               "name": "Reckless Rage",
-              "quantity": 2,
-              "role": "mainboard"
-            },
-            {
-              "name": "Academic Dispute",
-              "quantity": 2,
-              "role": "mainboard"
-            },
-            {
-              "name": "Kumano Faces Kakkazan",
               "quantity": 4,
-              "role": "mainboard"
-            },
-            {
-              "name": "Monstrous Rage",
-              "quantity": 4,
-              "role": "mainboard"
-            },
-            {
-              "name": "Boltwave",
-              "quantity": 4,
-              "role": "mainboard"
-            },
-            {
-              "name": "Pompous Battlemage",
-              "quantity": 3,
-              "role": "mainboard"
-            },
-            {
-              "name": "Boros Charm",
-              "quantity": 3,
-              "role": "mainboard"
-            },
-            {
-              "name": "Slickshot Show-Off",
-              "quantity": 1,
               "role": "mainboard"
             },
             {
@@ -4686,18 +4626,23 @@
               "role": "mainboard"
             },
             {
-              "name": "Stingcaster Mage",
-              "quantity": 2,
-              "role": "mainboard"
-            },
-            {
-              "name": "Screaming Nemesis",
+              "name": "Tasha Yar, Out of Time",
               "quantity": 3,
               "role": "mainboard"
             },
             {
-              "name": "Clifftop Retreat",
-              "quantity": 2,
+              "name": "Bonecrusher Giant",
+              "quantity": 3,
+              "role": "mainboard"
+            },
+            {
+              "name": "Screaming Nemesis",
+              "quantity": 4,
+              "role": "mainboard"
+            },
+            {
+              "name": "Sunspine Lynx",
+              "quantity": 4,
               "role": "mainboard"
             },
             {
@@ -4706,23 +4651,23 @@
               "role": "mainboard"
             },
             {
-              "name": "Inspiring Vantage",
-              "quantity": 4,
+              "name": "Mountain",
+              "quantity": 13,
               "role": "mainboard"
             },
             {
-              "name": "Mountain",
+              "name": "Mutavault",
               "quantity": 4,
               "role": "mainboard"
             },
             {
               "name": "Ramunap Ruins",
-              "quantity": 2,
+              "quantity": 3,
               "role": "mainboard"
             },
             {
-              "name": "Sacred Foundry",
-              "quantity": 4,
+              "name": "Rockface Village",
+              "quantity": 2,
               "role": "mainboard"
             },
             {
@@ -4731,10 +4676,10 @@
               "role": "mainboard"
             }
           ],
-          "meta_share": 0.0652,
+          "meta_share": 0.0816,
           "name": "Mono Red",
-          "representative_decklist_url": "https://aetherhub.com/Metagame/Explorer-BO1/Deck/boros-1439233",
-          "sample_count": 104
+          "representative_decklist_url": "https://aetherhub.com/Metagame/Explorer-BO1/Deck/mono-red-1444561",
+          "sample_count": 130
         },
         {
           "colors": [
@@ -4832,7 +4777,7 @@
               "role": "mainboard"
             }
           ],
-          "meta_share": 0.0652,
+          "meta_share": 0.061200000000000004,
           "name": "Mono Red",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Explorer-BO1/Deck/mono-red-1438100",
           "sample_count": 156
@@ -4913,7 +4858,7 @@
               "role": "mainboard"
             }
           ],
-          "meta_share": 0.0435,
+          "meta_share": 0.0408,
           "name": "Mono Red",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Explorer-BO1/Deck/mono-red-1441755",
           "sample_count": 78
@@ -5040,7 +4985,7 @@
               "role": "mainboard"
             }
           ],
-          "meta_share": 0.0435,
+          "meta_share": 0.0408,
           "name": "Azorius Kaheera",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Explorer-BO1/Deck/azorius-kaheera-1441399",
           "sample_count": 364
@@ -5142,10 +5087,112 @@
               "role": "mainboard"
             }
           ],
-          "meta_share": 0.0435,
+          "meta_share": 0.0408,
           "name": "Selesnya",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Explorer-BO1/Deck/selesnya-1437116",
           "sample_count": 104
+        },
+        {
+          "colors": [
+            "U",
+            "R"
+          ],
+          "decklist": [
+            {
+              "name": "Boomerang Basics",
+              "quantity": 3,
+              "role": "mainboard"
+            },
+            {
+              "name": "Stormchaser's Talent",
+              "quantity": 4,
+              "role": "mainboard"
+            },
+            {
+              "name": "Academic Dispute",
+              "quantity": 4,
+              "role": "mainboard"
+            },
+            {
+              "name": "Soul-Scar Mage",
+              "quantity": 4,
+              "role": "mainboard"
+            },
+            {
+              "name": "Monastery Swiftspear",
+              "quantity": 4,
+              "role": "mainboard"
+            },
+            {
+              "name": "Reckless Rage",
+              "quantity": 2,
+              "role": "mainboard"
+            },
+            {
+              "name": "Burst Lightning",
+              "quantity": 3,
+              "role": "mainboard"
+            },
+            {
+              "name": "Sleight of Hand",
+              "quantity": 4,
+              "role": "mainboard"
+            },
+            {
+              "name": "Pompous Battlemage",
+              "quantity": 4,
+              "role": "mainboard"
+            },
+            {
+              "name": "Emberheart Challenger",
+              "quantity": 4,
+              "role": "mainboard"
+            },
+            {
+              "name": "Flow State",
+              "quantity": 4,
+              "role": "mainboard"
+            },
+            {
+              "name": "Island",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Riverglide Pathway",
+              "quantity": 2,
+              "role": "mainboard"
+            },
+            {
+              "name": "Riverpyre Verge",
+              "quantity": 4,
+              "role": "mainboard"
+            },
+            {
+              "name": "Shivan Reef",
+              "quantity": 3,
+              "role": "mainboard"
+            },
+            {
+              "name": "Snow-Covered Mountain",
+              "quantity": 2,
+              "role": "mainboard"
+            },
+            {
+              "name": "Spirebluff Canal",
+              "quantity": 4,
+              "role": "mainboard"
+            },
+            {
+              "name": "Steam Vents",
+              "quantity": 4,
+              "role": "mainboard"
+            }
+          ],
+          "meta_share": 0.0408,
+          "name": "Izzet",
+          "representative_decklist_url": "https://aetherhub.com/Metagame/Explorer-BO1/Deck/izzet-1435713",
+          "sample_count": 52
         },
         {
           "colors": [
@@ -5259,7 +5306,7 @@
               "role": "mainboard"
             }
           ],
-          "meta_share": 0.0217,
+          "meta_share": 0.0204,
           "name": "Gruul",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Explorer-BO1/Deck/gruul-1444298",
           "sample_count": 26
@@ -5340,7 +5387,7 @@
               "role": "mainboard"
             }
           ],
-          "meta_share": 0.0217,
+          "meta_share": 0.0204,
           "name": "Mono Black",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Explorer-BO1/Deck/mono-black-1444224",
           "sample_count": 78
@@ -5406,7 +5453,7 @@
               "role": "mainboard"
             }
           ],
-          "meta_share": 0.0217,
+          "meta_share": 0.0204,
           "name": "Mono Red",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Explorer-BO1/Deck/mono-red-1443787",
           "sample_count": 104
@@ -5528,7 +5575,7 @@
               "role": "mainboard"
             }
           ],
-          "meta_share": 0.0217,
+          "meta_share": 0.0204,
           "name": "Dimir",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Explorer-BO1/Deck/dimir-1443786",
           "sample_count": 26
@@ -5538,74 +5585,8 @@
             "U",
             "R"
           ],
-          "decklist": [
-            {
-              "name": "Mox Amber",
-              "quantity": 4,
-              "role": "mainboard"
-            },
-            {
-              "name": "Gran-Gran",
-              "quantity": 4,
-              "role": "mainboard"
-            },
-            {
-              "name": "Boomerang Basics",
-              "quantity": 4,
-              "role": "mainboard"
-            },
-            {
-              "name": "Springleaf Drum",
-              "quantity": 4,
-              "role": "mainboard"
-            },
-            {
-              "name": "Geist of Saint Thalia",
-              "quantity": 4,
-              "role": "mainboard"
-            },
-            {
-              "name": "Thassa's Oracle",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Accumulate Wisdom",
-              "quantity": 4,
-              "role": "mainboard"
-            },
-            {
-              "name": "It'll Quench Ya!",
-              "quantity": 4,
-              "role": "mainboard"
-            },
-            {
-              "name": "Abandon Attachments",
-              "quantity": 4,
-              "role": "mainboard"
-            },
-            {
-              "name": "Anthropological Mission",
-              "quantity": 4,
-              "role": "mainboard"
-            },
-            {
-              "name": "This Town Ain't Big Enough",
-              "quantity": 4,
-              "role": "mainboard"
-            },
-            {
-              "name": "Island",
-              "quantity": 18,
-              "role": "mainboard"
-            },
-            {
-              "name": "Otawara, Soaring City",
-              "quantity": 1,
-              "role": "mainboard"
-            }
-          ],
-          "meta_share": 0.0217,
+          "decklist": [],
+          "meta_share": 0.0204,
           "name": "Mono Blue",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Explorer-BO1/Deck/mono-blue-1443591",
           "sample_count": 78
@@ -5616,7 +5597,7 @@
             "G"
           ],
           "decklist": [],
-          "meta_share": 0.0217,
+          "meta_share": 0.0204,
           "name": "Simic",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Explorer-BO1/Deck/simic-1442197",
           "sample_count": 26
@@ -5626,7 +5607,7 @@
             "B"
           ],
           "decklist": [],
-          "meta_share": 0.0217,
+          "meta_share": 0.0204,
           "name": "Mono Black",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Explorer-BO1/Deck/mono-black-1441990",
           "sample_count": 52
@@ -5637,7 +5618,7 @@
             "R"
           ],
           "decklist": [],
-          "meta_share": 0.0217,
+          "meta_share": 0.0204,
           "name": "Rakdos",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Explorer-BO1/Deck/rakdos-1441970",
           "sample_count": 26
@@ -5648,7 +5629,7 @@
             "R"
           ],
           "decklist": [],
-          "meta_share": 0.0217,
+          "meta_share": 0.0204,
           "name": "Izzet",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Explorer-BO1/Deck/izzet-1441742",
           "sample_count": 78
@@ -5658,7 +5639,7 @@
             "W"
           ],
           "decklist": [],
-          "meta_share": 0.0217,
+          "meta_share": 0.0204,
           "name": "Mono White",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Explorer-BO1/Deck/mono-white-1441339",
           "sample_count": 156
@@ -5669,7 +5650,7 @@
             "R"
           ],
           "decklist": [],
-          "meta_share": 0.0217,
+          "meta_share": 0.0204,
           "name": "Rakdos",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Explorer-BO1/Deck/rakdos-1441105",
           "sample_count": 26
@@ -5680,7 +5661,7 @@
             "U"
           ],
           "decklist": [],
-          "meta_share": 0.0217,
+          "meta_share": 0.0204,
           "name": "Azorius",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Explorer-BO1/Deck/azorius-1440555",
           "sample_count": 26
@@ -5691,7 +5672,7 @@
             "B"
           ],
           "decklist": [],
-          "meta_share": 0.0217,
+          "meta_share": 0.0204,
           "name": "Dimir",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Explorer-BO1/Deck/dimir-1439893",
           "sample_count": 26
@@ -5702,7 +5683,7 @@
             "B"
           ],
           "decklist": [],
-          "meta_share": 0.0217,
+          "meta_share": 0.0204,
           "name": "Orzhov",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Explorer-BO1/Deck/orzhov-1439842",
           "sample_count": 52
@@ -5712,7 +5693,7 @@
             "G"
           ],
           "decklist": [],
-          "meta_share": 0.0217,
+          "meta_share": 0.0204,
           "name": "Simic",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Explorer-BO1/Deck/simic-1439081",
           "sample_count": 26
@@ -5723,7 +5704,7 @@
             "B"
           ],
           "decklist": [],
-          "meta_share": 0.0217,
+          "meta_share": 0.0204,
           "name": "Four Color",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Explorer-BO1/Deck/four-color-1438716",
           "sample_count": 26
@@ -5733,7 +5714,7 @@
             "B"
           ],
           "decklist": [],
-          "meta_share": 0.0217,
+          "meta_share": 0.0204,
           "name": "Mono Black",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Explorer-BO1/Deck/mono-black-1438670",
           "sample_count": 104
@@ -5744,7 +5725,7 @@
             "G"
           ],
           "decklist": [],
-          "meta_share": 0.0217,
+          "meta_share": 0.0204,
           "name": "Selesnya",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Explorer-BO1/Deck/selesnya-1438476",
           "sample_count": 110
@@ -5754,7 +5735,7 @@
             "B"
           ],
           "decklist": [],
-          "meta_share": 0.0217,
+          "meta_share": 0.0204,
           "name": "Mono Black",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Explorer-BO1/Deck/mono-black-1438348",
           "sample_count": 26
@@ -5764,7 +5745,7 @@
             "R"
           ],
           "decklist": [],
-          "meta_share": 0.0217,
+          "meta_share": 0.0204,
           "name": "Mono Red",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Explorer-BO1/Deck/mono-red-1438308",
           "sample_count": 52
@@ -5776,7 +5757,7 @@
             "G"
           ],
           "decklist": [],
-          "meta_share": 0.0217,
+          "meta_share": 0.0204,
           "name": "Jund",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Explorer-BO1/Deck/jund-1437984",
           "sample_count": 52
@@ -5787,7 +5768,7 @@
             "G"
           ],
           "decklist": [],
-          "meta_share": 0.0217,
+          "meta_share": 0.0204,
           "name": "Simic",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Explorer-BO1/Deck/simic-1437924",
           "sample_count": 106
@@ -5798,7 +5779,7 @@
             "U"
           ],
           "decklist": [],
-          "meta_share": 0.0217,
+          "meta_share": 0.0204,
           "name": "Azorius",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Explorer-BO1/Deck/azorius-1437795",
           "sample_count": 52
@@ -5809,7 +5790,7 @@
             "R"
           ],
           "decklist": [],
-          "meta_share": 0.0217,
+          "meta_share": 0.0204,
           "name": "Izzet",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Explorer-BO1/Deck/izzet-1437780",
           "sample_count": 26
@@ -5823,7 +5804,7 @@
             "G"
           ],
           "decklist": [],
-          "meta_share": 0.0217,
+          "meta_share": 0.0204,
           "name": "Mono Green",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Explorer-BO1/Deck/mono-green-1436823",
           "sample_count": 52
@@ -5836,7 +5817,7 @@
             "G"
           ],
           "decklist": [],
-          "meta_share": 0.0217,
+          "meta_share": 0.0204,
           "name": "Four Color",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Explorer-BO1/Deck/four-color-1437201",
           "sample_count": 43
@@ -5848,7 +5829,7 @@
             "G"
           ],
           "decklist": [],
-          "meta_share": 0.0217,
+          "meta_share": 0.0204,
           "name": "Bant",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Explorer-BO1/Deck/bant-1437177",
           "sample_count": 78
@@ -5859,7 +5840,7 @@
             "U"
           ],
           "decklist": [],
-          "meta_share": 0.0217,
+          "meta_share": 0.0204,
           "name": "Azorius",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Explorer-BO1/Deck/azorius-1437160",
           "sample_count": 41
@@ -5870,7 +5851,7 @@
             "R"
           ],
           "decklist": [],
-          "meta_share": 0.0217,
+          "meta_share": 0.0204,
           "name": "Jund",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Explorer-BO1/Deck/jund-1437129",
           "sample_count": 26
@@ -5881,7 +5862,7 @@
             "U"
           ],
           "decklist": [],
-          "meta_share": 0.0217,
+          "meta_share": 0.0204,
           "name": "Azorius",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Explorer-BO1/Deck/azorius-1437017",
           "sample_count": 78
@@ -5892,7 +5873,7 @@
             "G"
           ],
           "decklist": [],
-          "meta_share": 0.0217,
+          "meta_share": 0.0204,
           "name": "Golgari",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Explorer-BO1/Deck/golgari-1436971",
           "sample_count": 182
@@ -5903,21 +5884,10 @@
             "G"
           ],
           "decklist": [],
-          "meta_share": 0.0217,
+          "meta_share": 0.0204,
           "name": "Selesnya",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Explorer-BO1/Deck/selesnya-1436815",
           "sample_count": 52
-        },
-        {
-          "colors": [
-            "U",
-            "R"
-          ],
-          "decklist": [],
-          "meta_share": 0.0217,
-          "name": "Izzet",
-          "representative_decklist_url": "https://aetherhub.com/Metagame/Explorer-BO1/Deck/izzet-1435925",
-          "sample_count": 26
         },
         {
           "colors": [
@@ -5926,9 +5896,20 @@
             "G"
           ],
           "decklist": [],
-          "meta_share": 0.0217,
+          "meta_share": 0.0204,
           "name": "Sultai",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Explorer-BO1/Deck/sultai-1435859",
+          "sample_count": 26
+        },
+        {
+          "colors": [
+            "W",
+            "B"
+          ],
+          "decklist": [],
+          "meta_share": 0.0204,
+          "name": "Orzhov",
+          "representative_decklist_url": "https://aetherhub.com/Metagame/Explorer-BO1/Deck/orzhov-1435506",
           "sample_count": 26
         }
       ],
@@ -8047,7 +8028,7 @@
               "role": "mainboard"
             }
           ],
-          "meta_share": 0.0694,
+          "meta_share": 0.07139999999999999,
           "name": "Mono White",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-BO1/Deck/mono-white-1436475",
           "sample_count": 434
@@ -8162,7 +8143,7 @@
               "role": "mainboard"
             }
           ],
-          "meta_share": 0.0417,
+          "meta_share": 0.0429,
           "name": "Five Color",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-BO1/Deck/five-color-1442980",
           "sample_count": 379
@@ -8258,7 +8239,7 @@
               "role": "mainboard"
             }
           ],
-          "meta_share": 0.0417,
+          "meta_share": 0.0429,
           "name": "Mono Green",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-BO1/Deck/mono-green-1435982",
           "sample_count": 131
@@ -8339,7 +8320,7 @@
               "role": "mainboard"
             }
           ],
-          "meta_share": 0.0278,
+          "meta_share": 0.0286,
           "name": "Mono Red",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-BO1/Deck/mono-red-1438130",
           "sample_count": 62
@@ -8405,10 +8386,91 @@
               "role": "mainboard"
             }
           ],
-          "meta_share": 0.0278,
+          "meta_share": 0.0286,
           "name": "Mono Red",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-BO1/Deck/mono-red-1442189",
           "sample_count": 310
+        },
+        {
+          "colors": [
+            "R"
+          ],
+          "decklist": [
+            {
+              "name": "Fervent Champion",
+              "quantity": 2,
+              "role": "mainboard"
+            },
+            {
+              "name": "Scorch Spitter",
+              "quantity": 4,
+              "role": "mainboard"
+            },
+            {
+              "name": "Shock",
+              "quantity": 4,
+              "role": "mainboard"
+            },
+            {
+              "name": "Blazing Volley",
+              "quantity": 4,
+              "role": "mainboard"
+            },
+            {
+              "name": "Grim Initiate",
+              "quantity": 4,
+              "role": "mainboard"
+            },
+            {
+              "name": "Bonecrusher Giant",
+              "quantity": 3,
+              "role": "mainboard"
+            },
+            {
+              "name": "Heraldic Banner",
+              "quantity": 4,
+              "role": "mainboard"
+            },
+            {
+              "name": "Goblin Gathering",
+              "quantity": 3,
+              "role": "mainboard"
+            },
+            {
+              "name": "Light Up the Stage",
+              "quantity": 3,
+              "role": "mainboard"
+            },
+            {
+              "name": "Skewer the Critics",
+              "quantity": 3,
+              "role": "mainboard"
+            },
+            {
+              "name": "Anax, Hardened in the Forge",
+              "quantity": 4,
+              "role": "mainboard"
+            },
+            {
+              "name": "Legion Warboss",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Castle Embereth",
+              "quantity": 2,
+              "role": "mainboard"
+            },
+            {
+              "name": "Mountain",
+              "quantity": 19,
+              "role": "mainboard"
+            }
+          ],
+          "meta_share": 0.0143,
+          "name": "Mono Red Obosh",
+          "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-BO1/Deck/mono-red-obosh-1444570",
+          "sample_count": 31
         },
         {
           "colors": [
@@ -8563,7 +8625,7 @@
               "role": "mainboard"
             }
           ],
-          "meta_share": 0.0139,
+          "meta_share": 0.0143,
           "name": "Abzan",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-BO1/Deck/abzan-1444430",
           "sample_count": 31
@@ -8657,7 +8719,7 @@
               "role": "mainboard"
             }
           ],
-          "meta_share": 0.0139,
+          "meta_share": 0.0143,
           "name": "Four Color",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-BO1/Deck/four-color-1444427",
           "sample_count": 111
@@ -8774,7 +8836,7 @@
               "role": "mainboard"
             }
           ],
-          "meta_share": 0.0139,
+          "meta_share": 0.0143,
           "name": "Boros Lurrus",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-BO1/Deck/boros-lurrus-1444304",
           "sample_count": 124
@@ -8898,7 +8960,7 @@
               "role": "mainboard"
             }
           ],
-          "meta_share": 0.0139,
+          "meta_share": 0.0143,
           "name": "Five Color",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-BO1/Deck/five-color-1444303",
           "sample_count": 217
@@ -8907,69 +8969,8 @@
           "colors": [
             "B"
           ],
-          "decklist": [
-            {
-              "name": "Bilious Skulldweller",
-              "quantity": 4,
-              "role": "mainboard"
-            },
-            {
-              "name": "Cut Down",
-              "quantity": 4,
-              "role": "mainboard"
-            },
-            {
-              "name": "Necrogen Communion",
-              "quantity": 4,
-              "role": "mainboard"
-            },
-            {
-              "name": "Anoint with Affliction",
-              "quantity": 3,
-              "role": "mainboard"
-            },
-            {
-              "name": "Pestilent Syphoner",
-              "quantity": 4,
-              "role": "mainboard"
-            },
-            {
-              "name": "Drown in Ichor",
-              "quantity": 4,
-              "role": "mainboard"
-            },
-            {
-              "name": "Blightbelly Rat",
-              "quantity": 4,
-              "role": "mainboard"
-            },
-            {
-              "name": "Infectious Inquiry",
-              "quantity": 4,
-              "role": "mainboard"
-            },
-            {
-              "name": "Vraska's Fall",
-              "quantity": 4,
-              "role": "mainboard"
-            },
-            {
-              "name": "Vraska, Betrayal's Sting",
-              "quantity": 3,
-              "role": "mainboard"
-            },
-            {
-              "name": "Swamp",
-              "quantity": 18,
-              "role": "mainboard"
-            },
-            {
-              "name": "The Dross Pits",
-              "quantity": 4,
-              "role": "mainboard"
-            }
-          ],
-          "meta_share": 0.0139,
+          "decklist": [],
+          "meta_share": 0.0143,
           "name": "Mono Black",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-BO1/Deck/mono-black-1444209",
           "sample_count": 62
@@ -8980,7 +8981,7 @@
             "U"
           ],
           "decklist": [],
-          "meta_share": 0.0139,
+          "meta_share": 0.0143,
           "name": "Jeskai",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-BO1/Deck/jeskai-1443924",
           "sample_count": 31
@@ -8991,7 +8992,7 @@
             "G"
           ],
           "decklist": [],
-          "meta_share": 0.0139,
+          "meta_share": 0.0143,
           "name": "Simic",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-BO1/Deck/simic-1438125",
           "sample_count": 155
@@ -9004,7 +9005,7 @@
             "G"
           ],
           "decklist": [],
-          "meta_share": 0.0139,
+          "meta_share": 0.0143,
           "name": "Five Color",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-BO1/Deck/five-color-1443617",
           "sample_count": 31
@@ -9015,7 +9016,7 @@
             "G"
           ],
           "decklist": [],
-          "meta_share": 0.0139,
+          "meta_share": 0.0143,
           "name": "Golgari",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-BO1/Deck/golgari-1443600",
           "sample_count": 31
@@ -9027,7 +9028,7 @@
             "B"
           ],
           "decklist": [],
-          "meta_share": 0.0139,
+          "meta_share": 0.0143,
           "name": "Azorius Lurrus",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-BO1/Deck/azorius-lurrus-1443485",
           "sample_count": 31
@@ -9039,7 +9040,7 @@
             "G"
           ],
           "decklist": [],
-          "meta_share": 0.0139,
+          "meta_share": 0.0143,
           "name": "Jund",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-BO1/Deck/jund-1443315",
           "sample_count": 62
@@ -9053,7 +9054,7 @@
             "G"
           ],
           "decklist": [],
-          "meta_share": 0.0139,
+          "meta_share": 0.0143,
           "name": "Five Color",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-BO1/Deck/five-color-1443256",
           "sample_count": 124
@@ -9065,7 +9066,7 @@
             "G"
           ],
           "decklist": [],
-          "meta_share": 0.0139,
+          "meta_share": 0.0143,
           "name": "Izzet",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-BO1/Deck/izzet-1443117",
           "sample_count": 141
@@ -9076,7 +9077,7 @@
             "G"
           ],
           "decklist": [],
-          "meta_share": 0.0139,
+          "meta_share": 0.0143,
           "name": "Deck",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-BO1/Deck/deck-1442842",
           "sample_count": 62
@@ -9086,7 +9087,7 @@
             "W"
           ],
           "decklist": [],
-          "meta_share": 0.0139,
+          "meta_share": 0.0143,
           "name": "Mono White",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-BO1/Deck/mono-white-1442660",
           "sample_count": 31
@@ -9096,7 +9097,7 @@
             "B"
           ],
           "decklist": [],
-          "meta_share": 0.0139,
+          "meta_share": 0.0143,
           "name": "Dimir",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-BO1/Deck/dimir-1442456",
           "sample_count": 124
@@ -9108,7 +9109,7 @@
             "R"
           ],
           "decklist": [],
-          "meta_share": 0.0139,
+          "meta_share": 0.0143,
           "name": "Mardu",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-BO1/Deck/mardu-1442295",
           "sample_count": 31
@@ -9119,7 +9120,7 @@
             "R"
           ],
           "decklist": [],
-          "meta_share": 0.0139,
+          "meta_share": 0.0143,
           "name": "Mono White",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-BO1/Deck/mono-white-1442215",
           "sample_count": 62
@@ -9132,7 +9133,7 @@
             "G"
           ],
           "decklist": [],
-          "meta_share": 0.0139,
+          "meta_share": 0.0143,
           "name": "Four Color",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-BO1/Deck/four-color-1442025",
           "sample_count": 124
@@ -9143,7 +9144,7 @@
             "U"
           ],
           "decklist": [],
-          "meta_share": 0.0139,
+          "meta_share": 0.0143,
           "name": "Azorius",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-BO1/Deck/azorius-1441752",
           "sample_count": 144
@@ -9153,7 +9154,7 @@
             "W"
           ],
           "decklist": [],
-          "meta_share": 0.0139,
+          "meta_share": 0.0143,
           "name": "Mono White",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-BO1/Deck/mono-white-1441725",
           "sample_count": 186
@@ -9163,7 +9164,7 @@
             "W"
           ],
           "decklist": [],
-          "meta_share": 0.0139,
+          "meta_share": 0.0143,
           "name": "Mono White",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-BO1/Deck/mono-white-1441593",
           "sample_count": 31
@@ -9174,7 +9175,7 @@
             "B"
           ],
           "decklist": [],
-          "meta_share": 0.0139,
+          "meta_share": 0.0143,
           "name": "Orzhov",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-BO1/Deck/orzhov-1441366",
           "sample_count": 31
@@ -9185,7 +9186,7 @@
             "G"
           ],
           "decklist": [],
-          "meta_share": 0.0139,
+          "meta_share": 0.0143,
           "name": "Mono White",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-BO1/Deck/mono-white-1440326",
           "sample_count": 310
@@ -9199,7 +9200,7 @@
             "G"
           ],
           "decklist": [],
-          "meta_share": 0.0139,
+          "meta_share": 0.0143,
           "name": "Five Color",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-BO1/Deck/five-color-1441150",
           "sample_count": 31
@@ -9209,7 +9210,7 @@
             "G"
           ],
           "decklist": [],
-          "meta_share": 0.0139,
+          "meta_share": 0.0143,
           "name": "Mono Green",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-BO1/Deck/mono-green-1440925",
           "sample_count": 112
@@ -9219,7 +9220,7 @@
             "B"
           ],
           "decklist": [],
-          "meta_share": 0.0139,
+          "meta_share": 0.0143,
           "name": "Mono Black Lurrus",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-BO1/Deck/mono-black-lurrus-1440636",
           "sample_count": 31
@@ -9229,7 +9230,7 @@
             "U"
           ],
           "decklist": [],
-          "meta_share": 0.0139,
+          "meta_share": 0.0143,
           "name": "Mono Blue",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-BO1/Deck/mono-blue-1440627",
           "sample_count": 31
@@ -9239,7 +9240,7 @@
             "C"
           ],
           "decklist": [],
-          "meta_share": 0.0139,
+          "meta_share": 0.0143,
           "name": "Colorless",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-BO1/Deck/colorless-1440526",
           "sample_count": 124
@@ -9250,7 +9251,7 @@
             "R"
           ],
           "decklist": [],
-          "meta_share": 0.0139,
+          "meta_share": 0.0143,
           "name": "Mardu",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-BO1/Deck/mardu-1440500",
           "sample_count": 341
@@ -9260,7 +9261,7 @@
             "G"
           ],
           "decklist": [],
-          "meta_share": 0.0139,
+          "meta_share": 0.0143,
           "name": "Mono Green",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-BO1/Deck/mono-green-1440284",
           "sample_count": 139
@@ -9270,7 +9271,7 @@
             "W"
           ],
           "decklist": [],
-          "meta_share": 0.0139,
+          "meta_share": 0.0143,
           "name": "Boros",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-BO1/Deck/boros-1439878",
           "sample_count": 31
@@ -9281,7 +9282,7 @@
             "U"
           ],
           "decklist": [],
-          "meta_share": 0.0139,
+          "meta_share": 0.0143,
           "name": "Azorius",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-BO1/Deck/azorius-1439633",
           "sample_count": 69
@@ -9291,7 +9292,7 @@
             "W"
           ],
           "decklist": [],
-          "meta_share": 0.0139,
+          "meta_share": 0.0143,
           "name": "Mono White",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-BO1/Deck/mono-white-1437128",
           "sample_count": 372
@@ -9302,7 +9303,7 @@
             "G"
           ],
           "decklist": [],
-          "meta_share": 0.0139,
+          "meta_share": 0.0143,
           "name": "Golgari",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-BO1/Deck/golgari-1439237",
           "sample_count": 119
@@ -9312,7 +9313,7 @@
             "G"
           ],
           "decklist": [],
-          "meta_share": 0.0139,
+          "meta_share": 0.0143,
           "name": "Mono Green",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-BO1/Deck/mono-green-1439214",
           "sample_count": 31
@@ -9323,7 +9324,7 @@
             "G"
           ],
           "decklist": [],
-          "meta_share": 0.0139,
+          "meta_share": 0.0143,
           "name": "Naya",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-BO1/Deck/naya-1439023",
           "sample_count": 31
@@ -9333,7 +9334,7 @@
             "C"
           ],
           "decklist": [],
-          "meta_share": 0.0139,
+          "meta_share": 0.0143,
           "name": "Colorless",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-BO1/Deck/colorless-1438977",
           "sample_count": 62
@@ -9344,7 +9345,7 @@
             "B"
           ],
           "decklist": [],
-          "meta_share": 0.0139,
+          "meta_share": 0.0143,
           "name": "Orzhov",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-BO1/Deck/orzhov-1438714",
           "sample_count": 124
@@ -9354,7 +9355,7 @@
             "U"
           ],
           "decklist": [],
-          "meta_share": 0.0139,
+          "meta_share": 0.0143,
           "name": "Mono Blue",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-BO1/Deck/mono-blue-1438679",
           "sample_count": 189
@@ -9364,7 +9365,7 @@
             "W"
           ],
           "decklist": [],
-          "meta_share": 0.0139,
+          "meta_share": 0.0143,
           "name": "Mono White",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-BO1/Deck/mono-white-1437781",
           "sample_count": 31
@@ -9375,7 +9376,7 @@
             "R"
           ],
           "decklist": [],
-          "meta_share": 0.0139,
+          "meta_share": 0.0143,
           "name": "Rakdos",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-BO1/Deck/rakdos-1437772",
           "sample_count": 156
@@ -9387,7 +9388,7 @@
             "G"
           ],
           "decklist": [],
-          "meta_share": 0.0139,
+          "meta_share": 0.0143,
           "name": "Five Color",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-BO1/Deck/five-color-1437752",
           "sample_count": 31
@@ -9397,20 +9398,10 @@
             "U"
           ],
           "decklist": [],
-          "meta_share": 0.0139,
+          "meta_share": 0.0143,
           "name": "Deck",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-BO1/Deck/deck-1437648",
           "sample_count": 31
-        },
-        {
-          "colors": [
-            "R"
-          ],
-          "decklist": [],
-          "meta_share": 0.0139,
-          "name": "Jund",
-          "representative_decklist_url": "https://aetherhub.com/Metagame/Historic-BO1/Deck/jund-1437631",
-          "sample_count": 62
         }
       ],
       "sample_size": null,
@@ -9597,7 +9588,7 @@
               "role": "sideboard"
             }
           ],
-          "meta_share": 0.1,
+          "meta_share": 0.125,
           "name": "Azorius",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Traditional-Historic/Deck/azorius-1442022",
           "sample_count": 26
@@ -9769,7 +9760,7 @@
               "role": "sideboard"
             }
           ],
-          "meta_share": 0.1,
+          "meta_share": 0.125,
           "name": "Selesnya",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Traditional-Historic/Deck/selesnya-1436828",
           "sample_count": 458
@@ -9981,191 +9972,10 @@
               "role": "sideboard"
             }
           ],
-          "meta_share": 0.1,
+          "meta_share": 0.125,
           "name": "Azorius",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Traditional-Historic/Deck/azorius-1439303",
           "sample_count": 27
-        },
-        {
-          "colors": [
-            "G"
-          ],
-          "decklist": [
-            {
-              "name": "Elvish Mystic",
-              "quantity": 4,
-              "role": "mainboard"
-            },
-            {
-              "name": "Llanowar Elves",
-              "quantity": 4,
-              "role": "mainboard"
-            },
-            {
-              "name": "Wirewood Symbiote",
-              "quantity": 2,
-              "role": "mainboard"
-            },
-            {
-              "name": "Allosaurus Shepherd",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Green Sun's Zenith",
-              "quantity": 4,
-              "role": "mainboard"
-            },
-            {
-              "name": "Elvish Warmaster",
-              "quantity": 2,
-              "role": "mainboard"
-            },
-            {
-              "name": "Priest of Titania",
-              "quantity": 4,
-              "role": "mainboard"
-            },
-            {
-              "name": "Elvish Visionary",
-              "quantity": 2,
-              "role": "mainboard"
-            },
-            {
-              "name": "Skyshroud Lookout",
-              "quantity": 2,
-              "role": "mainboard"
-            },
-            {
-              "name": "Leaf-Crowned Visionary",
-              "quantity": 2,
-              "role": "mainboard"
-            },
-            {
-              "name": "Elvish Archdruid",
-              "quantity": 4,
-              "role": "mainboard"
-            },
-            {
-              "name": "Formidable Speaker",
-              "quantity": 2,
-              "role": "mainboard"
-            },
-            {
-              "name": "Genesis Wave",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Eladamri, Korvecdal",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Thousand-Year Elixir",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Shaman of the Pack",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Collected Company",
-              "quantity": 2,
-              "role": "mainboard"
-            },
-            {
-              "name": "Craterhoof Behemoth",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Boseiju, Who Endures",
-              "quantity": 2,
-              "role": "mainboard"
-            },
-            {
-              "name": "Cavern of Souls",
-              "quantity": 3,
-              "role": "mainboard"
-            },
-            {
-              "name": "Darkbore Pathway",
-              "quantity": 3,
-              "role": "mainboard"
-            },
-            {
-              "name": "Forest",
-              "quantity": 4,
-              "role": "mainboard"
-            },
-            {
-              "name": "Nykthos, Shrine to Nyx",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Overgrown Tomb",
-              "quantity": 4,
-              "role": "mainboard"
-            },
-            {
-              "name": "Prismatic Vista",
-              "quantity": 2,
-              "role": "mainboard"
-            },
-            {
-              "name": "Three Tree City",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Wirewood Symbiote",
-              "quantity": 2,
-              "role": "sideboard"
-            },
-            {
-              "name": "Inquisition of Kozilek",
-              "quantity": 4,
-              "role": "sideboard"
-            },
-            {
-              "name": "Scavenging Ooze",
-              "quantity": 2,
-              "role": "sideboard"
-            },
-            {
-              "name": "Reclamation Sage",
-              "quantity": 2,
-              "role": "sideboard"
-            },
-            {
-              "name": "Tyvar, the Pummeler",
-              "quantity": 1,
-              "role": "sideboard"
-            },
-            {
-              "name": "Collected Company",
-              "quantity": 2,
-              "role": "sideboard"
-            },
-            {
-              "name": "Triumph of the Hordes",
-              "quantity": 1,
-              "role": "sideboard"
-            },
-            {
-              "name": "Toski, Bearer of Secrets",
-              "quantity": 1,
-              "role": "sideboard"
-            }
-          ],
-          "meta_share": 0.1,
-          "name": "Golgari",
-          "representative_decklist_url": "https://aetherhub.com/Metagame/Traditional-Historic/Deck/golgari-1435692",
-          "sample_count": 242
         },
         {
           "colors": [
@@ -10299,7 +10109,7 @@
               "role": "sideboard"
             }
           ],
-          "meta_share": 0.1,
+          "meta_share": 0.125,
           "name": "Dimir Lurrus",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Traditional-Historic/Deck/dimir-lurrus-1439213",
           "sample_count": 28
@@ -10466,7 +10276,7 @@
               "role": "sideboard"
             }
           ],
-          "meta_share": 0.1,
+          "meta_share": 0.125,
           "name": "Dimir",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Traditional-Historic/Deck/dimir-1438321",
           "sample_count": 26
@@ -10603,7 +10413,7 @@
               "role": "sideboard"
             }
           ],
-          "meta_share": 0.1,
+          "meta_share": 0.125,
           "name": "Naya",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Traditional-Historic/Deck/naya-1436245",
           "sample_count": 137
@@ -10776,7 +10586,7 @@
               "role": "sideboard"
             }
           ],
-          "meta_share": 0.1,
+          "meta_share": 0.125,
           "name": "Simic Yorion",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Traditional-Historic/Deck/simic-yorion-1436224",
           "sample_count": 95
@@ -10948,157 +10758,10 @@
               "role": "sideboard"
             }
           ],
-          "meta_share": 0.1,
+          "meta_share": 0.125,
           "name": "Izzet",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Traditional-Historic/Deck/izzet-1436189",
           "sample_count": 41
-        },
-        {
-          "colors": [
-            "U",
-            "G"
-          ],
-          "decklist": [
-            {
-              "name": "Portent of Calamity",
-              "quantity": 2,
-              "role": "mainboard"
-            },
-            {
-              "name": "Utopia Sprawl",
-              "quantity": 4,
-              "role": "mainboard"
-            },
-            {
-              "name": "Kozilek's Command",
-              "quantity": 4,
-              "role": "mainboard"
-            },
-            {
-              "name": "Malevolent Rumble",
-              "quantity": 4,
-              "role": "mainboard"
-            },
-            {
-              "name": "Talisman of Curiosity",
-              "quantity": 4,
-              "role": "mainboard"
-            },
-            {
-              "name": "Talisman of Resilience",
-              "quantity": 2,
-              "role": "mainboard"
-            },
-            {
-              "name": "Ugin's Binding",
-              "quantity": 2,
-              "role": "mainboard"
-            },
-            {
-              "name": "Sowing Mycospawn",
-              "quantity": 4,
-              "role": "mainboard"
-            },
-            {
-              "name": "Devourer of Destiny",
-              "quantity": 4,
-              "role": "mainboard"
-            },
-            {
-              "name": "Sire of Seven Deaths",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Nulldrifter",
-              "quantity": 3,
-              "role": "mainboard"
-            },
-            {
-              "name": "Ugin, Eye of the Storms",
-              "quantity": 3,
-              "role": "mainboard"
-            },
-            {
-              "name": "Emrakul, the Promised End",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Breeding Pool",
-              "quantity": 4,
-              "role": "mainboard"
-            },
-            {
-              "name": "Cavern of Souls",
-              "quantity": 2,
-              "role": "mainboard"
-            },
-            {
-              "name": "Echoing Cavern",
-              "quantity": 2,
-              "role": "mainboard"
-            },
-            {
-              "name": "Forest",
-              "quantity": 4,
-              "role": "mainboard"
-            },
-            {
-              "name": "Island",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Prismatic Vista",
-              "quantity": 4,
-              "role": "mainboard"
-            },
-            {
-              "name": "Sanctum of Ugin",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Ugin's Labyrinth",
-              "quantity": 4,
-              "role": "mainboard"
-            },
-            {
-              "name": "Chalice of the Void",
-              "quantity": 4,
-              "role": "sideboard"
-            },
-            {
-              "name": "Damping Sphere",
-              "quantity": 3,
-              "role": "sideboard"
-            },
-            {
-              "name": "Disruptor Flute",
-              "quantity": 2,
-              "role": "sideboard"
-            },
-            {
-              "name": "Unlicensed Hearse",
-              "quantity": 2,
-              "role": "sideboard"
-            },
-            {
-              "name": "Dismember",
-              "quantity": 3,
-              "role": "sideboard"
-            },
-            {
-              "name": "Ugin, the Spirit Dragon",
-              "quantity": 1,
-              "role": "sideboard"
-            }
-          ],
-          "meta_share": 0.1,
-          "name": "Deck",
-          "representative_decklist_url": "https://aetherhub.com/Metagame/Traditional-Historic/Deck/deck-1435546",
-          "sample_count": 27
         }
       ],
       "sample_size": null,
@@ -11210,10 +10873,10 @@
               "role": "mainboard"
             }
           ],
-          "meta_share": 0.0496,
+          "meta_share": 0.053,
           "name": "Mono White",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Standard-BO1/Deck/mono-white-1444296",
-          "sample_count": 1097
+          "sample_count": 1128
         },
         {
           "colors": [
@@ -11337,7 +11000,7 @@
               "role": "mainboard"
             }
           ],
-          "meta_share": 0.0496,
+          "meta_share": 0.0492,
           "name": "Orzhov",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Standard-BO1/Deck/esper-1441584",
           "sample_count": 1109
@@ -11464,7 +11127,7 @@
               "role": "mainboard"
             }
           ],
-          "meta_share": 0.0496,
+          "meta_share": 0.0492,
           "name": "Azorius",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Standard-BO1/Deck/azorius-1442461",
           "sample_count": 1088
@@ -11535,7 +11198,7 @@
               "role": "mainboard"
             }
           ],
-          "meta_share": 0.0305,
+          "meta_share": 0.030299999999999997,
           "name": "Mono White",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Standard-BO1/Deck/mono-white-1444277",
           "sample_count": 537
@@ -11644,7 +11307,7 @@
               "role": "mainboard"
             }
           ],
-          "meta_share": 0.026699999999999998,
+          "meta_share": 0.0265,
           "name": "Four Color",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Standard-BO1/Deck/four-color-1443909",
           "sample_count": 868
@@ -11761,7 +11424,7 @@
               "role": "mainboard"
             }
           ],
-          "meta_share": 0.0229,
+          "meta_share": 0.0227,
           "name": "Azorius",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Standard-BO1/Deck/jeskai-1441907",
           "sample_count": 714
@@ -11852,117 +11515,10 @@
               "role": "mainboard"
             }
           ],
-          "meta_share": 0.0229,
+          "meta_share": 0.0227,
           "name": "Mono Green",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Standard-BO1/Deck/mono-green-1443903",
-          "sample_count": 372
-        },
-        {
-          "colors": [
-            "W",
-            "G"
-          ],
-          "decklist": [
-            {
-              "name": "Gene Pollinator",
-              "quantity": 4,
-              "role": "mainboard"
-            },
-            {
-              "name": "Llanowar Elves",
-              "quantity": 4,
-              "role": "mainboard"
-            },
-            {
-              "name": "Pawpatch Recruit",
-              "quantity": 4,
-              "role": "mainboard"
-            },
-            {
-              "name": "Guiding Hydra",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Meltstrider's Resolve",
-              "quantity": 2,
-              "role": "mainboard"
-            },
-            {
-              "name": "Seam Rip",
-              "quantity": 2,
-              "role": "mainboard"
-            },
-            {
-              "name": "Bejeweled Warg",
-              "quantity": 4,
-              "role": "mainboard"
-            },
-            {
-              "name": "Michelangelo, Weirdness to 11",
-              "quantity": 4,
-              "role": "mainboard"
-            },
-            {
-              "name": "Surrak, Elusive Hunter",
-              "quantity": 2,
-              "role": "mainboard"
-            },
-            {
-              "name": "Practiced Offense",
-              "quantity": 4,
-              "role": "mainboard"
-            },
-            {
-              "name": "Ouroboroid",
-              "quantity": 4,
-              "role": "mainboard"
-            },
-            {
-              "name": "Brightglass Gearhulk",
-              "quantity": 2,
-              "role": "mainboard"
-            },
-            {
-              "name": "Abandoned Air Temple",
-              "quantity": 2,
-              "role": "mainboard"
-            },
-            {
-              "name": "Forest",
-              "quantity": 6,
-              "role": "mainboard"
-            },
-            {
-              "name": "Hushwood Verge",
-              "quantity": 4,
-              "role": "mainboard"
-            },
-            {
-              "name": "Multiversal Passage",
-              "quantity": 2,
-              "role": "mainboard"
-            },
-            {
-              "name": "Plains",
-              "quantity": 2,
-              "role": "mainboard"
-            },
-            {
-              "name": "Starting Town",
-              "quantity": 3,
-              "role": "mainboard"
-            },
-            {
-              "name": "Temple Garden",
-              "quantity": 4,
-              "role": "mainboard"
-            }
-          ],
-          "meta_share": 0.0191,
-          "name": "Selesnya",
-          "representative_decklist_url": "https://aetherhub.com/Metagame/Standard-BO1/Deck/selesnya-1440286",
-          "sample_count": 503
+          "sample_count": 434
         },
         {
           "colors": [
@@ -12055,10 +11611,102 @@
               "role": "mainboard"
             }
           ],
-          "meta_share": 0.015300000000000001,
+          "meta_share": 0.0152,
           "name": "Mono Black",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Standard-BO1/Deck/mono-black-1444300",
           "sample_count": 222
+        },
+        {
+          "colors": [
+            "W",
+            "G"
+          ],
+          "decklist": [
+            {
+              "name": "Llanowar Elves",
+              "quantity": 4,
+              "role": "mainboard"
+            },
+            {
+              "name": "Pawpatch Recruit",
+              "quantity": 4,
+              "role": "mainboard"
+            },
+            {
+              "name": "Gnarlid Colony",
+              "quantity": 3,
+              "role": "mainboard"
+            },
+            {
+              "name": "Innkeeper's Talent",
+              "quantity": 4,
+              "role": "mainboard"
+            },
+            {
+              "name": "Sheltered by Ghosts",
+              "quantity": 4,
+              "role": "mainboard"
+            },
+            {
+              "name": "Michelangelo, Weirdness to 11",
+              "quantity": 4,
+              "role": "mainboard"
+            },
+            {
+              "name": "Bejeweled Warg",
+              "quantity": 4,
+              "role": "mainboard"
+            },
+            {
+              "name": "Jadzia Dax, Living Legacy",
+              "quantity": 3,
+              "role": "mainboard"
+            },
+            {
+              "name": "Practiced Offense",
+              "quantity": 4,
+              "role": "mainboard"
+            },
+            {
+              "name": "Ouroboroid",
+              "quantity": 4,
+              "role": "mainboard"
+            },
+            {
+              "name": "Abandoned Air Temple",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Ba Sing Se",
+              "quantity": 2,
+              "role": "mainboard"
+            },
+            {
+              "name": "Forest",
+              "quantity": 7,
+              "role": "mainboard"
+            },
+            {
+              "name": "Hushwood Verge",
+              "quantity": 4,
+              "role": "mainboard"
+            },
+            {
+              "name": "Plains",
+              "quantity": 4,
+              "role": "mainboard"
+            },
+            {
+              "name": "Temple Garden",
+              "quantity": 4,
+              "role": "mainboard"
+            }
+          ],
+          "meta_share": 0.0152,
+          "name": "Selesnya",
+          "representative_decklist_url": "https://aetherhub.com/Metagame/Standard-BO1/Deck/selesnya-1441721",
+          "sample_count": 472
         },
         {
           "colors": [
@@ -12162,20 +11810,31 @@
               "role": "mainboard"
             }
           ],
-          "meta_share": 0.015300000000000001,
+          "meta_share": 0.0152,
           "name": "Boros",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Standard-BO1/Deck/boros-1443478",
           "sample_count": 386
         },
         {
           "colors": [
-            "W"
+            "U",
+            "B"
           ],
           "decklist": [],
-          "meta_share": 0.0115,
-          "name": "Mono White",
-          "representative_decklist_url": "https://aetherhub.com/Metagame/Standard-BO1/Deck/mono-white-1440554",
-          "sample_count": 93
+          "meta_share": 0.011399999999999999,
+          "name": "Dimir",
+          "representative_decklist_url": "https://aetherhub.com/Metagame/Standard-BO1/Deck/dimir-1444548",
+          "sample_count": 124
+        },
+        {
+          "colors": [
+            "G"
+          ],
+          "decklist": [],
+          "meta_share": 0.011399999999999999,
+          "name": "Mono Green",
+          "representative_decklist_url": "https://aetherhub.com/Metagame/Standard-BO1/Deck/mono-green-1444272",
+          "sample_count": 125
         },
         {
           "colors": [
@@ -12183,7 +11842,7 @@
             "U"
           ],
           "decklist": [],
-          "meta_share": 0.0115,
+          "meta_share": 0.011399999999999999,
           "name": "Azorius",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Standard-BO1/Deck/azorius-1443410",
           "sample_count": 124
@@ -12194,7 +11853,7 @@
             "R"
           ],
           "decklist": [],
-          "meta_share": 0.0115,
+          "meta_share": 0.011399999999999999,
           "name": "Mono Red",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Standard-BO1/Deck/mono-red-1443782",
           "sample_count": 93
@@ -12204,7 +11863,7 @@
             "R"
           ],
           "decklist": [],
-          "meta_share": 0.0115,
+          "meta_share": 0.011399999999999999,
           "name": "Mono Red",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Standard-BO1/Deck/mono-red-1441589",
           "sample_count": 318
@@ -12215,7 +11874,7 @@
             "G"
           ],
           "decklist": [],
-          "meta_share": 0.0115,
+          "meta_share": 0.011399999999999999,
           "name": "Temur",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Standard-BO1/Deck/temur-1443390",
           "sample_count": 454
@@ -12226,7 +11885,7 @@
             "R"
           ],
           "decklist": [],
-          "meta_share": 0.0115,
+          "meta_share": 0.011399999999999999,
           "name": "Rakdos",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Standard-BO1/Deck/rakdos-1443309",
           "sample_count": 155
@@ -12236,31 +11895,18 @@
             "B"
           ],
           "decklist": [],
-          "meta_share": 0.0115,
+          "meta_share": 0.011399999999999999,
           "name": "Mono Black",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Standard-BO1/Deck/mono-black-1440933",
           "sample_count": 155
         },
         {
           "colors": [
-            "W",
-            "U",
-            "B",
-            "R"
-          ],
-          "decklist": [],
-          "meta_share": 0.0115,
-          "name": "Four Color",
-          "representative_decklist_url": "https://aetherhub.com/Metagame/Standard-BO1/Deck/four-color-1443132",
-          "sample_count": 155
-        },
-        {
-          "colors": [
             "U",
             "R"
           ],
           "decklist": [],
-          "meta_share": 0.0115,
+          "meta_share": 0.011399999999999999,
           "name": "Izzet",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Standard-BO1/Deck/izzet-1442300",
           "sample_count": 217
@@ -12270,20 +11916,21 @@
             "W"
           ],
           "decklist": [],
-          "meta_share": 0.0115,
+          "meta_share": 0.011399999999999999,
           "name": "Mono White",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Standard-BO1/Deck/mono-white-1441930",
           "sample_count": 155
         },
         {
           "colors": [
-            "G"
+            "B",
+            "R"
           ],
           "decklist": [],
-          "meta_share": 0.0115,
-          "name": "Mono Green",
-          "representative_decklist_url": "https://aetherhub.com/Metagame/Standard-BO1/Deck/mono-green-1441086",
-          "sample_count": 158
+          "meta_share": 0.0076,
+          "name": "Rakdos",
+          "representative_decklist_url": "https://aetherhub.com/Metagame/Standard-BO1/Deck/rakdos-1444566",
+          "sample_count": 186
         },
         {
           "colors": [
@@ -12318,6 +11965,16 @@
           "name": "Dimir",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Standard-BO1/Deck/dimir-1444071",
           "sample_count": 155
+        },
+        {
+          "colors": [
+            "W"
+          ],
+          "decklist": [],
+          "meta_share": 0.0076,
+          "name": "Mono White",
+          "representative_decklist_url": "https://aetherhub.com/Metagame/Standard-BO1/Deck/mono-white-1440554",
+          "sample_count": 62
         },
         {
           "colors": [
@@ -12387,14 +12044,16 @@
         },
         {
           "colors": [
+            "W",
             "U",
-            "B"
+            "B",
+            "R"
           ],
           "decklist": [],
           "meta_share": 0.0076,
-          "name": "Dimir",
-          "representative_decklist_url": "https://aetherhub.com/Metagame/Standard-BO1/Deck/five-color-1443255",
-          "sample_count": 62
+          "name": "Four Color",
+          "representative_decklist_url": "https://aetherhub.com/Metagame/Standard-BO1/Deck/four-color-1443132",
+          "sample_count": 93
         },
         {
           "colors": [
@@ -12416,6 +12075,69 @@
           "name": "Mono White",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Standard-BO1/Deck/mono-white-1441586",
           "sample_count": 124
+        },
+        {
+          "colors": [
+            "B"
+          ],
+          "decklist": [],
+          "meta_share": 0.0038,
+          "name": "Mono Black",
+          "representative_decklist_url": "https://aetherhub.com/Metagame/Standard-BO1/Deck/mono-black-1444692",
+          "sample_count": 264
+        },
+        {
+          "colors": [
+            "B",
+            "R"
+          ],
+          "decklist": [],
+          "meta_share": 0.0038,
+          "name": "Mono Red",
+          "representative_decklist_url": "https://aetherhub.com/Metagame/Standard-BO1/Deck/mono-red-1444686",
+          "sample_count": 31
+        },
+        {
+          "colors": [
+            "B",
+            "R"
+          ],
+          "decklist": [],
+          "meta_share": 0.0038,
+          "name": "Rakdos",
+          "representative_decklist_url": "https://aetherhub.com/Metagame/Standard-BO1/Deck/rakdos-1444563",
+          "sample_count": 31
+        },
+        {
+          "colors": [
+            "G"
+          ],
+          "decklist": [],
+          "meta_share": 0.0038,
+          "name": "Mono Green",
+          "representative_decklist_url": "https://aetherhub.com/Metagame/Standard-BO1/Deck/mono-green-1444557",
+          "sample_count": 78
+        },
+        {
+          "colors": [
+            "W"
+          ],
+          "decklist": [],
+          "meta_share": 0.0038,
+          "name": "Mono White",
+          "representative_decklist_url": "https://aetherhub.com/Metagame/Standard-BO1/Deck/mono-white-1444549",
+          "sample_count": 62
+        },
+        {
+          "colors": [
+            "R",
+            "G"
+          ],
+          "decklist": [],
+          "meta_share": 0.0038,
+          "name": "Naya",
+          "representative_decklist_url": "https://aetherhub.com/Metagame/Standard-BO1/Deck/naya-1444541",
+          "sample_count": 355
         },
         {
           "colors": [
@@ -12451,17 +12173,6 @@
           "name": "Gruul",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Standard-BO1/Deck/gruul-1444305",
           "sample_count": 62
-        },
-        {
-          "colors": [
-            "B",
-            "R"
-          ],
-          "decklist": [],
-          "meta_share": 0.0038,
-          "name": "Rakdos",
-          "representative_decklist_url": "https://aetherhub.com/Metagame/Standard-BO1/Deck/rakdos-1444412",
-          "sample_count": 124
         },
         {
           "colors": [
@@ -12539,75 +12250,6 @@
           "name": "Selesnya",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Standard-BO1/Deck/selesnya-1444292",
           "sample_count": 93
-        },
-        {
-          "colors": [
-            "W",
-            "B",
-            "G"
-          ],
-          "decklist": [],
-          "meta_share": 0.0038,
-          "name": "Abzan",
-          "representative_decklist_url": "https://aetherhub.com/Metagame/Standard-BO1/Deck/abzan-1443026",
-          "sample_count": 186
-        },
-        {
-          "colors": [
-            "W",
-            "U",
-            "R",
-            "G"
-          ],
-          "decklist": [],
-          "meta_share": 0.0038,
-          "name": "Four Color",
-          "representative_decklist_url": "https://aetherhub.com/Metagame/Standard-BO1/Deck/four-color-1444278",
-          "sample_count": 62
-        },
-        {
-          "colors": [
-            "W",
-            "R"
-          ],
-          "decklist": [],
-          "meta_share": 0.0038,
-          "name": "Boros",
-          "representative_decklist_url": "https://aetherhub.com/Metagame/Standard-BO1/Deck/boros-1444276",
-          "sample_count": 31
-        },
-        {
-          "colors": [
-            "U",
-            "B",
-            "G"
-          ],
-          "decklist": [],
-          "meta_share": 0.0038,
-          "name": "Four Color",
-          "representative_decklist_url": "https://aetherhub.com/Metagame/Standard-BO1/Deck/four-color-1444234",
-          "sample_count": 31
-        },
-        {
-          "colors": [
-            "R",
-            "G"
-          ],
-          "decklist": [],
-          "meta_share": 0.0038,
-          "name": "Gruul",
-          "representative_decklist_url": "https://aetherhub.com/Metagame/Standard-BO1/Deck/gruul-1444232",
-          "sample_count": 62
-        },
-        {
-          "colors": [
-            "R"
-          ],
-          "decklist": [],
-          "meta_share": 0.0038,
-          "name": "Mono Red",
-          "representative_decklist_url": "https://aetherhub.com/Metagame/Standard-BO1/Deck/mono-red-1444212",
-          "sample_count": 31
         }
       ],
       "sample_size": null,
@@ -14314,6 +13956,28 @@
         },
         {
           "colors": [
+            "B",
+            "G"
+          ],
+          "decklist": [],
+          "meta_share": 0.012199999999999999,
+          "name": "Golgari",
+          "representative_decklist_url": "https://aetherhub.com/Metagame/Traditional-Standard/Deck/golgari-1444693",
+          "sample_count": 135
+        },
+        {
+          "colors": [
+            "R",
+            "G"
+          ],
+          "decklist": [],
+          "meta_share": 0.012199999999999999,
+          "name": "Gruul",
+          "representative_decklist_url": "https://aetherhub.com/Metagame/Traditional-Standard/Deck/gruul-1444554",
+          "sample_count": 187
+        },
+        {
+          "colors": [
             "U",
             "R",
             "G"
@@ -14708,29 +14372,6 @@
           "name": "Boros",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Traditional-Standard/Deck/boros-1441404",
           "sample_count": 52
-        },
-        {
-          "colors": [
-            "U",
-            "R"
-          ],
-          "decklist": [],
-          "meta_share": 0.012199999999999999,
-          "name": "Izzet",
-          "representative_decklist_url": "https://aetherhub.com/Metagame/Traditional-Standard/Deck/izzet-1441378",
-          "sample_count": 108
-        },
-        {
-          "colors": [
-            "U",
-            "R",
-            "G"
-          ],
-          "decklist": [],
-          "meta_share": 0.012199999999999999,
-          "name": "Temur",
-          "representative_decklist_url": "https://aetherhub.com/Metagame/Traditional-Standard/Deck/temur-1441372",
-          "sample_count": 109
         }
       ],
       "sample_size": null,
@@ -14941,7 +14582,7 @@
               "role": "mainboard"
             }
           ],
-          "meta_share": 0.25,
+          "meta_share": 0.2407,
           "name": "Ajani Resolute",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Brawl/Deck/ajani-resolute-1442004",
           "sample_count": 380
@@ -14967,10 +14608,10 @@
               "role": "mainboard"
             }
           ],
-          "meta_share": 0.15380000000000002,
+          "meta_share": 0.1852,
           "name": "Elspeth, Storm Slayer",
-          "representative_decklist_url": "https://aetherhub.com/Metagame/Brawl/Deck/elspeth-storm-slayer-1444039",
-          "sample_count": 200
+          "representative_decklist_url": "https://aetherhub.com/Metagame/Brawl/Deck/elspeth-storm-slayer-1444535",
+          "sample_count": 224
         },
         {
           "colors": [
@@ -15038,7 +14679,7 @@
               "role": "mainboard"
             }
           ],
-          "meta_share": 0.0962,
+          "meta_share": 0.0926,
           "name": "Liliana the Faultless",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Brawl/Deck/liliana-the-faultless-1434363",
           "sample_count": 192
@@ -15244,7 +14885,7 @@
               "role": "mainboard"
             }
           ],
-          "meta_share": 0.07690000000000001,
+          "meta_share": 0.0741,
           "name": "Kona, Rescue Beastie",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Brawl/Deck/kona-rescue-beastie-1395768",
           "sample_count": 826
@@ -15511,7 +15152,7 @@
               "role": "mainboard"
             }
           ],
-          "meta_share": 0.0385,
+          "meta_share": 0.037000000000000005,
           "name": "Ketramose, the New Dawn",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Brawl/Deck/ketramose-the-new-dawn-1444314",
           "sample_count": 56
@@ -15649,7 +15290,7 @@
               "role": "mainboard"
             }
           ],
-          "meta_share": 0.15380000000000002,
+          "meta_share": 0.1333,
           "name": "Five Color",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Timeless-BO1/Deck/five-color-1444312",
           "sample_count": 104
@@ -15771,9 +15412,132 @@
               "role": "mainboard"
             }
           ],
-          "meta_share": 0.15380000000000002,
+          "meta_share": 0.1333,
           "name": "Dimir",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Timeless-BO1/Deck/dimir-1438459",
+          "sample_count": 104
+        },
+        {
+          "colors": [
+            "W",
+            "U",
+            "G"
+          ],
+          "decklist": [
+            {
+              "name": "Stifle",
+              "quantity": 4,
+              "role": "mainboard"
+            },
+            {
+              "name": "Swords to Plowshares",
+              "quantity": 4,
+              "role": "mainboard"
+            },
+            {
+              "name": "Brainstorm",
+              "quantity": 4,
+              "role": "mainboard"
+            },
+            {
+              "name": "Daze",
+              "quantity": 3,
+              "role": "mainboard"
+            },
+            {
+              "name": "Mana Drain",
+              "quantity": 4,
+              "role": "mainboard"
+            },
+            {
+              "name": "Counterspell",
+              "quantity": 2,
+              "role": "mainboard"
+            },
+            {
+              "name": "Oko, Thief of Crowns",
+              "quantity": 4,
+              "role": "mainboard"
+            },
+            {
+              "name": "Archmage's Charm",
+              "quantity": 2,
+              "role": "mainboard"
+            },
+            {
+              "name": "Supreme Verdict",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "The One Ring",
+              "quantity": 4,
+              "role": "mainboard"
+            },
+            {
+              "name": "Force of Will",
+              "quantity": 4,
+              "role": "mainboard"
+            },
+            {
+              "name": "Breeding Pool",
+              "quantity": 4,
+              "role": "mainboard"
+            },
+            {
+              "name": "Flooded Strand",
+              "quantity": 4,
+              "role": "mainboard"
+            },
+            {
+              "name": "Forest",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Hallowed Fountain",
+              "quantity": 4,
+              "role": "mainboard"
+            },
+            {
+              "name": "Island",
+              "quantity": 2,
+              "role": "mainboard"
+            },
+            {
+              "name": "Meticulous Archive",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Misty Rainforest",
+              "quantity": 4,
+              "role": "mainboard"
+            },
+            {
+              "name": "Plains",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Polluted Delta",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Scalding Tarn",
+              "quantity": 1,
+              "role": "mainboard"
+            },
+            {
+              "name": "Spara's Headquarters",
+              "quantity": 1,
+              "role": "mainboard"
+            }
+          ],
+          "meta_share": 0.0667,
+          "name": "Bant Kaheera",
+          "representative_decklist_url": "https://aetherhub.com/Metagame/Timeless-BO1/Deck/bant-kaheera-1444571",
           "sample_count": 104
         },
         {
@@ -15883,7 +15647,7 @@
               "role": "mainboard"
             }
           ],
-          "meta_share": 0.07690000000000001,
+          "meta_share": 0.0667,
           "name": "Izzet",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Timeless-BO1/Deck/izzet-1444444",
           "sample_count": 78
@@ -16007,7 +15771,7 @@
               "role": "mainboard"
             }
           ],
-          "meta_share": 0.07690000000000001,
+          "meta_share": 0.0667,
           "name": "Four Color",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Timeless-BO1/Deck/four-color-1443779",
           "sample_count": 390
@@ -16124,7 +15888,7 @@
               "role": "mainboard"
             }
           ],
-          "meta_share": 0.07690000000000001,
+          "meta_share": 0.0667,
           "name": "Four Color",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Timeless-BO1/Deck/four-color-1441148",
           "sample_count": 130
@@ -16220,7 +15984,7 @@
               "role": "mainboard"
             }
           ],
-          "meta_share": 0.07690000000000001,
+          "meta_share": 0.0667,
           "name": "Colorless",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Timeless-BO1/Deck/colorless-1440653",
           "sample_count": 104
@@ -16336,7 +16100,7 @@
               "role": "mainboard"
             }
           ],
-          "meta_share": 0.07690000000000001,
+          "meta_share": 0.0667,
           "name": "Mono Blue",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Timeless-BO1/Deck/mono-blue-1440639",
           "sample_count": 52
@@ -16422,7 +16186,7 @@
               "role": "mainboard"
             }
           ],
-          "meta_share": 0.07690000000000001,
+          "meta_share": 0.0667,
           "name": "Deck",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Timeless-BO1/Deck/deck-1440632",
           "sample_count": 26
@@ -16558,7 +16322,7 @@
               "role": "mainboard"
             }
           ],
-          "meta_share": 0.07690000000000001,
+          "meta_share": 0.0667,
           "name": "Mono Black",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Timeless-BO1/Deck/mono-black-1438122",
           "sample_count": 78
@@ -16567,134 +16331,8 @@
           "colors": [
             "R"
           ],
-          "decklist": [
-            {
-              "name": "Dawn-Blessed Pennant",
-              "quantity": 2,
-              "role": "mainboard"
-            },
-            {
-              "name": "Conspicuous Snoop",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Hobgoblin, Mantled Marauder",
-              "quantity": 2,
-              "role": "mainboard"
-            },
-            {
-              "name": "Goblin Piledriver",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Goblin Morningstar",
-              "quantity": 2,
-              "role": "mainboard"
-            },
-            {
-              "name": "Ruby Medallion",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Goblin Matron",
-              "quantity": 2,
-              "role": "mainboard"
-            },
-            {
-              "name": "Hulking Bugbear",
-              "quantity": 2,
-              "role": "mainboard"
-            },
-            {
-              "name": "General Kreat, the Boltbringer",
-              "quantity": 2,
-              "role": "mainboard"
-            },
-            {
-              "name": "Goblin Warchief",
-              "quantity": 2,
-              "role": "mainboard"
-            },
-            {
-              "name": "Krenko, Tin Street Kingpin",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Herald's Horn",
-              "quantity": 2,
-              "role": "mainboard"
-            },
-            {
-              "name": "Bloodline Pretender",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Krenko, Baron of Tin Street",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Goblin Chieftain",
-              "quantity": 2,
-              "role": "mainboard"
-            },
-            {
-              "name": "Icon of Ancestry",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Goblin Chainwhirler",
-              "quantity": 2,
-              "role": "mainboard"
-            },
-            {
-              "name": "Goblin Trashmaster",
-              "quantity": 2,
-              "role": "mainboard"
-            },
-            {
-              "name": "Door of Destinies",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Krenko, Mob Boss",
-              "quantity": 2,
-              "role": "mainboard"
-            },
-            {
-              "name": "Goblin Gang Leader",
-              "quantity": 2,
-              "role": "mainboard"
-            },
-            {
-              "name": "Battle Squadron",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Muxus, Goblin Grandee",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Lotus Field",
-              "quantity": 1,
-              "role": "mainboard"
-            },
-            {
-              "name": "Mountain",
-              "quantity": 23,
-              "role": "mainboard"
-            }
-          ],
-          "meta_share": 0.07690000000000001,
+          "decklist": [],
+          "meta_share": 0.0667,
           "name": "Mono Red",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Timeless-BO1/Deck/mono-red-1437592",
           "sample_count": 26
@@ -16705,9 +16343,20 @@
             "R"
           ],
           "decklist": [],
-          "meta_share": 0.07690000000000001,
+          "meta_share": 0.0667,
           "name": "Izzet",
           "representative_decklist_url": "https://aetherhub.com/Metagame/Timeless-BO1/Deck/izzet-1437260",
+          "sample_count": 26
+        },
+        {
+          "colors": [
+            "U",
+            "B"
+          ],
+          "decklist": [],
+          "meta_share": 0.0667,
+          "name": "Deck",
+          "representative_decklist_url": "https://aetherhub.com/Metagame/Timeless-BO1/Deck/deck-1435716",
           "sample_count": 26
         }
       ],
@@ -17053,11 +16702,11 @@
       "single_source": true
     }
   },
-  "generated_at": "2026-12-28T15:42:20Z",
+  "generated_at": "2026-12-29T14:38:17Z",
   "schema_version": 1,
   "sources": [
     {
-      "fetched_at": "2026-12-28T15:42:20Z",
+      "fetched_at": "2026-12-29T14:38:17Z",
       "name": "aetherhub",
       "url": "https://aetherhub.com/Metagame/"
     }
